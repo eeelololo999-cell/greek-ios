@@ -174,7 +174,7 @@ final class BrowserController: UIViewController, WKNavigationDelegate, WKUIDeleg
         gxBar.isHidden = !gxMode
         view.addSubview(gxBar)
         let titles = ["СТАРТ", "GX CORNER", "ВКЛАДКИ", "НАСТРОЙКИ"]
-        let selectors: [Selector] = [#selector(gxStart), #selector(gxCorner), #selector(showTabsDialog), #selector(openSettings)]
+        let selectors: [Selector] = [#selector(gxStart), #selector(gxCorner), #selector(showTabsDialog), #selector(openSettingsAction)]
         gxButtons = titles.enumerated().map { index, title in
             let b = UIButton(type: .system)
             b.setTitle(title, for: .normal)
@@ -667,7 +667,7 @@ final class BrowserController: UIViewController, WKNavigationDelegate, WKUIDeleg
         present(nav, animated: true)
     }
 
-    @objc private func openSettings() {
+    @objc private func openSettingsAction() {
         openSettings(tab: .appearance)
     }
 
