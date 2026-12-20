@@ -305,6 +305,11 @@ final class BrowserController: UIViewController, WKNavigationDelegate, WKUIDeleg
         let config = WKWebViewConfiguration()
         config.defaultWebpagePreferences.allowsContentJavaScript = true
         config.preferences.javaScriptCanOpenWindowsAutomatically = true
+        config.allowsInlineMediaPlayback = true
+        config.allowsPictureInPictureMediaPlayback = true
+        if #available(iOS 15.4, *) {
+            config.preferences.isElementFullscreenEnabled = true
+        }
         config.applicationNameForUserAgent = "Version/18.0 Mobile/15E148 Safari/604.1"
         let ucc = WKUserContentController()
         ucc.add(WeakScriptHandler(self), name: "greek")
@@ -646,7 +651,7 @@ final class BrowserController: UIViewController, WKNavigationDelegate, WKUIDeleg
             MenuItem(glyph: "⌕", title: "Поисковая система", subtitle: "Текущая: \(SearchEngineInfo.byId(searchEngine).name)", action: "engine"),
             MenuItem(glyph: "＋", title: "Новая вкладка", subtitle: "Открыть чистую вкладку", action: "newtab"),
             MenuItem(glyph: "▣", title: "Вкладки", subtitle: "Открыто: \(tabs.count)", action: "tabs"),
-            MenuItem(glyph: "ⓘ", title: "О программе", subtitle: "GREEk 1.0 (iOS)", action: "about")
+            MenuItem(glyph: "ⓘ", title: "О программе", subtitle: "GREEk 1.0.1 (iOS)", action: "about")
         ]
         let vc = MenuViewController(items: items, theme: theme) { [weak self] action in
             guard let self = self else { return }
@@ -689,7 +694,7 @@ final class BrowserController: UIViewController, WKNavigationDelegate, WKUIDeleg
     }
 
     private func showAbout() {
-        let alert = UIAlertController(title: "О браузере GREEk", message: "GREEk 1.0 (iOS)\nКастомный браузер для iPhone и iPad на WebKit (WKWebView).\n\n25 тем, GX-режим, поисковики Яндекс / Google / DuckDuckGo, новогодние анимированные обои и меню в стиле настольной версии.", preferredStyle: .alert)
+        let alert = UIAlertController(title: "О браузере GREEk", message: "GREEk 1.0.1 (iOS)\nКастомный браузер для iPhone и iPad на WebKit (WKWebView).\n\n26 тем, GX-режим, поисковики Яндекс / Google / DuckDuckGo, новогодние анимированные обои и меню в стиле настольной версии.", preferredStyle: .alert)
         alert.addAction(UIAlertAction(title: "ОК", style: .default))
         present(alert, animated: true)
     }

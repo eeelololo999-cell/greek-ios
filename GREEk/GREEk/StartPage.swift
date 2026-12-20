@@ -104,7 +104,7 @@ enum StartPage {
           <div class="scenes">\(sceneButtons)</div>
           <div class="grid">
             <button class="tile" data-act="settings">Настройки<small>Темы, обои, поиск</small></button>
-            <button class="tile" data-act="themes">25 тем<small>Неоновые, тёмные, светлые, новогодние</small></button>
+            <button class="tile" data-act="themes">26 тем<small>Неоновые, тёмные, светлые, новогодние</small></button>
             <button class="tile" data-act="wallpaper">Анимированные обои<small>Пять новогодних сцен</small></button>
             <button class="tile" data-act="gx">GX-режим<small>Включить игровой стиль</small></button>
           </div>

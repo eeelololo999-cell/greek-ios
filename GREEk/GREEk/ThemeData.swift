@@ -43,6 +43,7 @@ struct ThemeData {
 
     static let themes: [ThemeData] = [
         ThemeData(id: "greek-neon", name: "GREEk Neon", light: false, bgHex: "#050806", bg2Hex: "#0a1710", panelHex: "#0c1611", panel2Hex: "#13241c", textHex: "#e9fff2", mutedHex: "#7fa991", accentHex: "#00ff85", accent2Hex: "#00d9ff", onAccentHex: "#02160b", borderHex: "#2900FF85"),
+        ThemeData(id: "liquid-glass", name: "Liquid Glass", light: false, bgHex: "#081426", bg2Hex: "#0f2438", panelHex: "#16304e", panel2Hex: "#22446c", textHex: "#f2fbff", mutedHex: "#a9c6dc", accentHex: "#7de3ff", accent2Hex: "#c4b5fd", onAccentHex: "#04121f", borderHex: "#66FFFFFF"),
         ThemeData(id: "gx-red", name: "GX Red", light: false, bgHex: "#080405", bg2Hex: "#17090b", panelHex: "#150a0c", panel2Hex: "#241114", textHex: "#fff0f0", mutedHex: "#a9888c", accentHex: "#ff2e43", accent2Hex: "#ff8a00", onAccentHex: "#120404", borderHex: "#33FF2E43"),
         ThemeData(id: "gx-cyan", name: "GX Cyan", light: false, bgHex: "#03080a", bg2Hex: "#071820", panelHex: "#09161c", panel2Hex: "#0f2530", textHex: "#e8fbff", mutedHex: "#7fa4b2", accentHex: "#00e5ff", accent2Hex: "#7c5cff", onAccentHex: "#03161c", borderHex: "#3300E5FF"),
         ThemeData(id: "amoled", name: "AMOLED Pro", light: false, bgHex: "#000000", bg2Hex: "#050505", panelHex: "#050505", panel2Hex: "#0e0e0e", textHex: "#f5f5f5", mutedHex: "#8c8c8c", accentHex: "#00ff85", accent2Hex: "#d9ffe9", onAccentHex: "#03150c", borderHex: "#1FFFFFFF"),

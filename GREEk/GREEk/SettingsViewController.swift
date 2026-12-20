@@ -209,12 +209,12 @@ final class SettingsViewController: UITableViewController {
         cell.detailTextLabel?.textColor = t.muted
         cell.selectionStyle = .none
         if indexPath.row == 0 {
-            cell.textLabel?.text = "GREEk 1.0 (iOS)"
+            cell.textLabel?.text = "GREEk 1.0.1 (iOS)"
             cell.textLabel?.font = UIFont.boldSystemFont(ofSize: 15)
             cell.detailTextLabel?.text = "iPhone и iPad · WebKit / WKWebView"
         } else if indexPath.row == 1 {
             cell.textLabel?.text = "Возможности"
-            cell.detailTextLabel?.text = "25 тем, GX-режим, 3 поисковика, новогодние анимированные обои"
+            cell.detailTextLabel?.text = "26 тем, GX-режим, 3 поисковика, новогодние анимированные обои"
         } else {
             cell.textLabel?.text = "Меню"
             cell.detailTextLabel?.text = "Вертикальное меню и настройки в духе настольной версии"

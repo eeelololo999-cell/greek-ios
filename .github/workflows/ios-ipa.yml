@@ -36,13 +36,13 @@ jobs:
           ls -la "$APP"
           mkdir -p Payload
           cp -R "$APP" Payload/
-          zip -qry GREEk-1.0.0-ios.ipa Payload
-          ls -lh GREEk-1.0.0-ios.ipa
-          unzip -l GREEk-1.0.0-ios.ipa | head -30
+          zip -qry GREEk-1.0.1-ios.ipa Payload
+          ls -lh GREEk-1.0.1-ios.ipa
+          unzip -l GREEk-1.0.1-ios.ipa | head -30
 
       - name: Upload IPA artifact
         uses: actions/upload-artifact@v4
         with:
-          name: GREEk-1.0.0-ios
-          path: GREEk-1.0.0-ios.ipa
+          name: GREEk-1.0.1-ios
+          path: GREEk-1.0.1-ios.ipa
           if-no-files-found: error
